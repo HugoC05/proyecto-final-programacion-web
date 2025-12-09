@@ -1,0 +1,521 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #222222;
+}
+
+main {
+  background-color: #ffffff;
+}
+
+a {
+  color: #999a9b !important; 
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.gobmx-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.gobmx-topbar {
+  background-color: #185533;
+  padding: 0.35rem 0;
+}
+
+.gobmx-logo__img {
+  height: 52px;
+  margin-right: 0.75rem;
+}
+
+.gobmx-logo__text {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  font-size: 1.1rem;
+}
+
+.gobmx-topnav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.gobmx-topnav a:hover {
+  text-decoration: underline;
+}
+
+.gobmx-search {
+  border: none;
+  background: transparent;
+  margin-left: 1.5rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.gobmx-subbar {
+  background-color: #01331e;
+}
+
+.gobmx-subnav {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding: 0.6rem 0;
+  flex-wrap: wrap;
+}
+
+.gobmx-subnav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.02rem;
+  font-weight: 500;
+}
+
+.gobmx-subnav a:hover {
+  text-decoration: underline;
+}
+
+.texto-presentacion {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.card-servicio {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.icono-servicio {
+  font-size: 2.2rem;
+}
+
+.enlace-servicio {
+  color: #155233;
+  text-decoration: none;
+  font-size: 0.98rem;
+}
+
+.enlace-servicio:hover {
+  text-decoration: underline;
+}
+
+.card-noticia {
+  border-radius: 1rem;
+  border: none;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-noticia img {
+  max-height: 190px;
+  object-fit: cover;
+}
+
+.card-noticia:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.18);
+}
+
+.gob-dir {
+  padding: 2.5rem 0 3rem;
+  background-color: #ffffff;
+}
+
+.gob-dir__title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #006341;
+  margin: 0 0 0.4rem;
+}
+
+.gob-dir__line {
+  background-color: #006341;
+  height: 6px;
+  width: 80px;
+  border-radius: 999px;
+  margin-bottom: 2rem;
+}
+
+.gob-dir__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem 3.5rem;
+}
+
+
+.gob-dir__item {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+}
+
+.gob-dir__photo {
+  width: 115px;
+  height: 115px;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.gob-dir__data h2,
+.gob-dir__data p {
+  margin: 0;
+  text-align: left !important;
+}
+
+.gob-dir__data h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 0.3rem;
+}
+
+.gob-dir__data p {
+  font-size: 1.05rem;
+  color: #777777;
+  line-height: 1.4;
+}
+
+.contacto-section {
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+  background-color: #ffffff;
+}
+
+.contacto-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #006341;
+  margin: 0 0 0.4rem;
+}
+
+.contacto-line {
+  width: 70px;
+  height: 6px;
+  background-color: #006341;
+  border-radius: 999px;
+  margin-bottom: 1.8rem;
+}
+
+.contacto-info p {
+  font-size: 1.1rem;
+  color: #444444;
+  margin-bottom: 0.9rem;
+}
+
+.contacto-subtitle {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #333333;
+}
+
+.contacto-map-card {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.2);
+  background-color: #ffffff;
+}
+
+.contacto-map-header {
+  background-color: #006341;
+  padding: 0.85rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contacto-map-title {
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.contacto-map-menu {
+  border: none;
+  background: transparent;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.contacto-map-menu span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #ffffff;
+}
+
+.contacto-map-body iframe {
+  width: 100%;
+  height: 340px;
+  border: 0;
+}
+
+/* FOOTER */
+.sep-footer {
+  background-color: #185533;
+  color: #ffffff;
+  padding: 3rem 0 1.5rem;
+  margin-top: 3rem;
+}
+
+.sep-footer__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4rem;
+}
+
+.sep-footer__col--logo {
+  flex: 0 0 230px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.sep-footer__logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.sep-footer__logo-img {
+  height: 60px;
+}
+
+.sep-footer__logo-text {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  font-size: 1.1rem;
+}
+
+.sep-footer__col {
+  flex: 1 1 220px;
+}
+
+.sep-footer__title {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.sep-footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sep-footer__list li + li {
+  margin-top: 0.4rem;
+}
+
+.sep-footer a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.sep-footer a:hover {
+  text-decoration: underline;
+}
+
+.sep-footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  margin-top: 2rem;
+  padding-top: 0.8rem;
+}
+
+.sep-footer__bottom-text {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.btn-link {
+  color: #6c757d !important;
+  text-decoration: none;
+}
+
+.btn-link:hover {
+  color: #545b62 !important;
+  text-decoration: underline;
+}
+
+.gob-dir a,
+.modal-body a {
+  color: #6c757d !important;
+  text-decoration: none;
+}
+
+.gob-dir a:hover,
+.modal-body a:hover {
+  color: #545b62 !important;
+  text-decoration: underline;
+}
+
+.btn-outline-primary {
+  color: #006341;
+  border-color: #006341;
+}
+
+.btn-outline-primary:hover {
+  background-color: #006341;
+  color: #ffffff;
+  border-color: #006341;
+}
+
+.navbar.navbar-dark.bg-primary {
+  background-color: #185533 !important;
+}
+
+.navbar.navbar-dark .navbar-brand,
+.navbar.navbar-dark .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar.navbar-dark .nav-link:hover {
+  color: #d4f5df !important;
+}
+
+.logo-sep {
+  height: 52px;
+  margin-right: 0.75rem;
+}
+
+@media (max-width: 992px) {
+  .gob-dir__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gob-dir__title,
+  .contacto-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .sep-footer__grid {
+    gap: 2rem;
+    flex-direction: column;
+  }
+
+  .sep-footer__col--logo {
+    flex: 1 1 100%;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .sep-footer__logo-wrap {
+    justify-content: center;
+  }
+
+  .sep-footer__col {
+    flex: 1 1 100%;
+  }
+
+  .contacto-section {
+    padding-top: 2rem;
+  }
+
+  .contacto-map-body iframe {
+    height: 260px;
+  }
+
+  .contacto-title {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .contacto-line {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .gobmx-topbar .container,
+  .gobmx-subbar .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .gobmx-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gobmx-logo__img {
+    width: 70px;
+    height: auto;
+    margin-right: 0;
+  }
+
+  .gobmx-logo__text {
+    font-size: 1.1rem;
+    line-height: 1.1;
+  }
+
+  .gobmx-topnav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .gobmx-subnav {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    padding-bottom: 12px;
+  }
+
+  .gobmx-subbar {
+    padding: 10px 0;
+  }
+
+  .card-servicio {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .gob-dir__title {
+    font-size: 2rem;
+  }
+
+  .gob-dir__item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gob-dir__photo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .texto-presentacion {
+    font-size: 1rem;
+  }
+}

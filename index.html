@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secretaría de Educación Pública - Rediseño</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="gobmx-header shadow-sm">
+  <div class="gobmx-topbar">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="gobmx-logo d-flex align-items-center">
+        <img src="img/logo_mx.png" alt="Gobierno de México" class="gobmx-logo__img">
+        <span class="gobmx-logo__text">Gobierno de México</span>
+      </div>
+
+      <nav class="gobmx-topnav d-flex align-items-center">
+        <a href="views/tramites.html">Trámites</a>
+        <a href="views/gobierno.html">Gobierno</a>
+        <a href="#inicio">English</a>
+        <button class="gobmx-search" type="button">
+          <span class="visually-hidden">Buscar</span> 🔍
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <div class="gobmx-subbar">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0">
+        <button class="navbar-toggler ms-auto" type="button"
+                data-bs-toggle="collapse" data-bs-target="#subnavMenu"
+                aria-controls="subnavMenu" aria-expanded="false"
+                aria-label="Mostrar navegación secundaria">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="subnavMenu">
+          <ul class="navbar-nav gobmx-subnav flex-lg-row flex-column text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#noticias">Boletines de prensa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#presentacion">Normas Jurídicas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Protección de Datos Personales</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#noticias">Noticias</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="views/directorio.html">Directorio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+<main>
+
+<div id="inicio" class="py-4 bg-light">
+  <div class="container">
+
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <a href="views/encuesta-formacion-continua.html">
+            <img src="img/carrusel_1.png" class="d-block img-fluid w-100" alt="">
+          </a>
+        </div>
+
+        <div class="carousel-item">
+          <a href="views/consentimiento-informado.html">
+            <img src="img/carrusel_2.png" class="d-block img-fluid w-100" alt="">
+          </a>
+        </div>
+
+        <div class="carousel-item">
+          <a href="views/resultados-vida-saludable.html">
+            <img src="img/carrusel_3.png" class="d-block img-fluid w-100" alt="">
+          </a>
+        </div>
+
+        <div class="carousel-item">
+          <a href="views/informacion-sep.html">
+            <img src="img/carrusel_4.png" class="d-block img-fluid w-100" alt="">
+          </a>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+
+    </div>
+  </div>
+</div>
+
+
+<div id="presentacion" class="py-5 bg-white">
+  <div class="container">
+    <p class="lead texto-presentacion">
+      La <strong>Secretaría de Educación Pública</strong> tiene como propósito esencial garantizar el derecho de la población en México a una educación equitativa, inclusiva, intercultural e integral, que tenga como eje principal el interés superior de las niñas, niños, adolescentes y jóvenes, en el nivel y modalidad que la requieran y en el lugar donde la demanden.
+    </p>
+  </div>
+</div>
+
+
+<div id="servicios" class="py-5 bg-white">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card card-servicio h-100 text-center" style="background-color:#e2f2ea;">
+          <div class="card-body d-flex flex-column">
+            <div class="icono-servicio mb-3">📋</div>
+            <h2 class="h4 mb-3">Docentes</h2>
+            <ul class="list-unstyled flex-grow-1">
+              <li><a href="views/docentes-cte.html" class="enlace-servicio">Consejos Técnicos Escolares</a></li>
+              <li><a href="views/docentes-formacion-continua.html" class="enlace-servicio">Formación Continua</a></li>
+              <li><a href="views/docentes-sala-maestros.html" class="enlace-servicio">Sala de Maestros</a></li>
+              <li><a href="views/docentes-usicamm.html" class="enlace-servicio">USICAMM</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card card-servicio h-100 text-center" style="background-color:#e2f2ea;">
+          <div class="card-body d-flex flex-column">
+            <div class="icono-servicio mb-3">📚</div>
+            <h2 class="h4 mb-3">Educación Básica</h2>
+            <ul class="list-unstyled flex-grow-1">
+              <li><a href="views/educacionbasica.html" class="enlace-servicio">Educación Básica</a></li>
+              <li><a href="views/calendario-escolar.html" class="enlace-servicio">Calendario Escolar</a></li>
+            </ul>
+            <a href="views/educacionbasica.html" class="btn mt-4 text-white" style="background-color:#165331;border-color:#165331;border-radius:999px;padding:0.55rem 2.4rem;font-size:0.9rem;">Ir al sitio ›</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card card-servicio h-100 text-center" style="background-color:#e2f2ea;">
+          <div class="card-body d-flex flex-column">
+            <div class="icono-servicio mb-3">🎓</div>
+            <h2 class="h4 mb-3">Educación Media Superior</h2>
+            <ul class="list-unstyled flex-grow-1">
+              <li><a href="views/educacion-media-superior.html" class="enlace-servicio">Educación Media Superior</a></li>
+              <li><a href="views/validez.html" class="enlace-servicio">Validez oficial de una institución</a></li>
+            </ul>
+            <a href="views/educacion-media-superior.html" class="btn mt-4 text-white" style="background-color:#165331;border-color:#165331;border-radius:999px;padding:0.55rem 2.4rem;font-size:0.9rem;">Ir al sitio ›</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card card-servicio h-100 text-center" style="background-color:#e2f2ea;">
+          <div class="card-body d-flex flex-column">
+            <div class="icono-servicio mb-3">🎓</div>
+            <h2 class="h4 mb-3">Educación Superior</h2>
+            <ul class="list-unstyled flex-grow-1">
+              <li><a href="views/educacion-superior.html" class="enlace-servicio">Educación Superior</a></li>
+              <li><a href="https://www.gob.mx/cedulaprofesional" class="enlace-servicio">Cédulas Profesionales</a></li>
+              <li><a href="views/validez.html" class="enlace-servicio">Validez oficial de una institución</a></li>
+            </ul>
+            <a href="views/educacion-superior.html" class="btn mt-4 text-white" style="background-color:#165331;border-color:#165331;border-radius:999px;padding:0.55rem 2.4rem;font-size:0.9rem;">Ir al sitio ›</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<section id="noticias" class="py-5 bg-light">
+  <div class="container">
+    <h1 class="h3 mb-4 fw-bold">Noticias y comunicados</h1>
+
+    <div class="row g-4">
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm card-noticia">
+          <img src="img/log.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <span class="badge bg-success mb-2">Convocatoria</span>
+            <h2 class="h5 mb-2">Convocatoria de becas para Educación Media Superior 2025</h2>
+            <p class="card-text small text-muted">Consulta los requisitos, fechas y lineamientos para acceder a los programas de apoyo económico.</p>
+            <p class="card-text"><small class="text-muted">Publicado: 27 de noviembre de 2025</small></p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm card-noticia">
+          <img src="img/cal.jpeg" class="card-img-top" alt="">
+          <div class="card-body">
+            <span class="badge bg-primary mb-2">Información</span>
+            <h2 class="h5 mb-2">Calendario escolar oficial 2025–2026</h2>
+            <p class="card-text small text-muted">Consulta los días festivos, recesos y fechas clave para todos los niveles educativos.</p>
+            <p class="card-text"><small class="text-muted">Publicado: 20 de noviembre de 2025</small></p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm card-noticia">
+          <img src="img/form.jpeg" class="card-img-top" alt="">
+          <div class="card-body">
+            <span class="badge bg-warning text-dark mb-2">Docentes</span>
+            <h2 class="h5 mb-2">Nuevos cursos de formación continua para docentes</h2>
+            <p class="card-text small text-muted">Programas en línea y presenciales para fortalecer las competencias pedagógicas del magisterio.</p>
+            <p class="card-text"><small class="text-muted">Publicado: 15 de noviembre de 2025</small></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="contacto" class="contacto-section">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+
+      <div class="col-lg-5">
+        <h1 class="contacto-title">Contacto</h1>
+        <div class="contacto-line"></div>
+
+        <div class="contacto-info">
+          <p>
+            República de Argentina 28 Centro Histórico<br>
+            06020 Ciudad de México, CDMX
+          </p>
+          <p>
+            Teléfono: <strong>55 3601 7599</strong><br>
+            Atención Ciudadana: <strong>800 288 6688</strong><br>
+            Horario de atención: <strong>08:00 a 20:00 horas</strong>
+          </p>
+          <p>Secretaría de Educación Pública.</p>
+        </div>
+
+        <h2 class="contacto-subtitle mt-4">Ingresar una petición de atención</h2>
+        <p class="text-muted">Para atención ciudadana comunícate a los números indicados o consulta los canales oficiales de la Secretaría de Educación Pública.</p>
+      </div>
+
+
+      <div class="col-lg-7">
+        <div class="contacto-map-card">
+          <div class="contacto-map-header">
+            <span class="contacto-map-title">sep</span>
+            <button class="contacto-map-menu" type="button" aria-label="Menú">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+
+          <div class="contacto-map-body">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.432353464707!2d-99.13444612447094!3d19.436917381843383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f933acf93e7f%3A0x58834e0a0693c487!2sRep%C3%BAblica%20de%20Argentina%2028%2C%20Centro%20Hist%C3%B3rico%20de%20la%20Cdad.%20de%20M%C3%A9xico%2C%20Centro%2C%20Cuauht%C3%A9moc%2C%2006020%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1765207397869!5m2!1ses-419!2smx"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="sep-footer">
+  <div class="container sep-footer__grid">
+
+    <div class="sep-footer__col sep-footer__col--logo">
+      <div class="sep-footer__logo-wrap">
+        <img src="img/logo_mx.png" alt="Gobierno de México" class="sep-footer__logo-img">
+        <span class="sep-footer__logo-text">Gobierno de México</span>
+      </div>
+    </div>
+
+    <div class="sep-footer__col">
+      <h3 class="sep-footer__title">Enlaces</h3>
+      <ul class="sep-footer__list">
+        <li><a href="https://datos.gob.mx/">Datos</a></li>
+        <li><a href="https://consultapublicamx.plataformadetransparencia.org.mx/vut-web/">PNT</a></li>
+        <li><a href="https://sidec.buengobierno.gob.mx/#!/">Denuncia</a></li>
+      </ul>
+    </div>
+
+    <div class="sep-footer__col">
+      <h3 class="sep-footer__title">¿Qué es gob.mx?</h3>
+      <p class="sep-footer__text">Es el portal único de trámites, información y participación ciudadana.</p>
+      <ul class="sep-footer__list">
+        <li><a href="views/accesibilidad.html">Declaración de Accesibilidad</a></li>
+        <li><a href="views/terminos.html">Términos y Condiciones</a></li>
+      </ul>
+    </div>
+
+    <div class="sep-footer__col">
+      <a href="#" class="sep-footer__link-strong">Denuncia contra servidores públicos</a>
+
+      <h3 class="sep-footer__title sep-footer__title--margin">Síguenos en</h3>
+      <ul class="sep-footer__social">
+        <li><a href="https://www.facebook.com/gobmexico">Facebook</a></li>
+        <li><a href="https://x.com/GobiernoMX">X</a></li>
+        <li><a href="https://www.instagram.com/gobmexico/">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@gobiernodemexico">YouTube</a></li>
+      </ul>
+
+      <div class="sep-footer__help">
+        <span class="sep-footer__help-number">079</span>
+        <span class="sep-footer__help-text">Comunícate, estamos para ayudarte</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sep-footer__bottom">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <p class="sep-footer__bottom-text mb-1 mb-md-0">
+      Sitio de práctica · Rediseño no oficial de la SEP para fines académicos.
+    </p>
+    <p class="sep-footer__bottom-text mb-0">
+      Proyecto Final - Programación Web 1 · Integrantes: Hugo Castilla Granados · Marcos Domínguez Álvarez
+    </p>
+  </div>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
